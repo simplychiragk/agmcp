@@ -107,7 +107,7 @@ Got features you want to see? Found a bug? Open an issue on our [GitHub Issues](
 # Clone the repository and build the binary
 git clone https://github.com/simplychiragk/agmcp.git
 cd agmcp
-go build -o agmcp.exe main.go
+go build -trimpath -o agmcp.exe .
 ```
 
 ---
